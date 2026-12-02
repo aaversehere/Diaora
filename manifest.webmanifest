@@ -1,0 +1,18 @@
+{
+  "name": "Diaora — Pemantauan & Edukasi Diabetes",
+  "short_name": "Diaora",
+  "description": "Aplikasi pemantauan gula darah, pengingat insulin & obat, kontrol 2 minggu, perawatan kaki harian, dan video edukasi diabetes untuk pasien dan tenaga kesehatan.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f8f7",
+  "theme_color": "#0d7c66",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

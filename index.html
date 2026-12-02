@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0d7c66" />
+  <title>Diaora — Pemantauan &amp; Edukasi Diabetes</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/main.css" />
+</head>
+<body>
+  <div id="app-frame" class="app-frame">
+    <!-- Top Bar (shown when logged in) -->
+    <header id="app-header" class="app-header hidden" aria-label="Navigasi atas">
+      <div class="header-brand">
+        <img src="./assets/icon.svg" alt="Diaora" class="brand-logo" />
+        <div>
+          <div class="brand-title">Diaora</div>
+          <div id="header-subtitle" class="brand-subtitle">Pemantau Diabetes</div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="header-bell-btn" class="bell-button" type="button" aria-label="Status lonceng pengingat" title="Lonceng Pengingat">
+          <span class="bell-icon" aria-hidden="true">🔔</span>
+          <span id="header-bell-badge" class="bell-badge hidden">0</span>
+        </button>
+        <button id="header-logout-btn" class="icon-btn" type="button" title="Keluar" aria-label="Keluar dari akun">
+          Keluar
+        </button>
+      </div>
+    </header>
+
+    <!-- Active Bell Banner (shown when an alarm is currently ringing or snoozed) -->
+    <div id="active-alarm-banner" class="alarm-banner hidden" role="alert">
+      <div class="alarm-banner-left">
+        <span class="bell-ringing-icon" aria-hidden="true">🔔</span>
+        <div>
+          <strong id="alarm-banner-title">Lonceng Pengingat Berdering!</strong>
+          <div id="alarm-banner-desc" class="alarm-banner-desc">Waktunya jadwal Anda.</div>
+        </div>
+      </div>
+      <div class="alarm-banner-actions">
+        <button id="alarm-banner-open" type="button" class="btn btn-sm btn-danger">Buka</button>
+      </div>
+    </div>
+
+    <!-- Main Dynamic View -->
+    <main id="app-main" class="app-main" tabindex="-1"></main>
+
+    <!-- Bottom Navigation (shown per role) -->
+    <nav id="bottom-nav" class="bottom-nav hidden" aria-label="Menu utama"></nav>
+  </div>
+
+  <!-- Global Ringing Bell Modal -->
+  <div id="alarm-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="alarm-modal-title">
+    <div class="modal-card alarm-modal-card">
+      <div class="alarm-bell-hero">
+        <span class="bell-hero-icon" aria-hidden="true">🔔</span>
+      </div>
+      <span id="alarm-modal-badge" class="badge badge-danger">Lonceng Berdering</span>
+      <h2 id="alarm-modal-title" class="alarm-modal-title">Pengingat Insulin / Obat</h2>
+      <p id="alarm-modal-subtitle" class="alarm-modal-subtitle">Jadwal pukul 07:00 telah tiba.</p>
+      <div id="alarm-modal-detail" class="alarm-modal-detail"></div>
+      <div class="alarm-modal-actions">
+        <button id="alarm-confirm-btn" type="button" class="btn btn-primary btn-block">
+          ✓ Sudah Diminum / Disuntikkan
+        </button>
+        <button id="alarm-snooze-btn" type="button" class="btn btn-outline btn-block">
+          ⏰ Tunda 10 Menit
+        </button>
+        <button id="alarm-mute-btn" type="button" class="btn btn-ghost btn-block">
+          🔇 Matikan Dering Saat Ini
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
