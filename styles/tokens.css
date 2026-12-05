@@ -1,0 +1,68 @@
+:root {
+  /* Brand & Medical Palette */
+  --bg-page: #eaf2f0;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f5f9f8;
+  --bg-muted: #e6efec;
+
+  --primary: #0d7c66;
+  --primary-dark: #095c4b;
+  --primary-light: #e0f5ef;
+  --accent: #0ea5e9;
+  --accent-light: #e0f2fe;
+
+  /* Clinical Status Colors */
+  --status-normal-bg: #dcfce7;
+  --status-normal-text: #166534;
+  --status-warn-bg: #fef3c7;
+  --status-warn-text: #92400e;
+  --status-danger-bg: #fee2e2;
+  --status-danger-text: #991b1b;
+  --status-low-bg: #e0f2fe;
+  --status-low-text: #075985;
+
+  /* Text & Border */
+  --text-main: #0f241f;
+  --text-secondary: #47605a;
+  --text-muted: #6f857f;
+  --border: #d5e3df;
+
+  /* Typography */
+  --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+
+  /* Layout & Elevation */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 2px 8px rgba(15, 36, 31, 0.05);
+  --shadow-md: 0 8px 24px rgba(15, 36, 31, 0.08);
+  --shadow-lg: 0 18px 44px rgba(15, 36, 31, 0.14);
+
+  /* Responsive Container Tokens */
+  --sidebar-width: 264px;
+  --container-max: 1380px;
+  --header-height: 68px;
+}
+
+@keyframes bell-ring {
+  0%, 100% { transform: rotate(0deg); }
+  12% { transform: rotate(18deg); }
+  24% { transform: rotate(-16deg); }
+  36% { transform: rotate(14deg); }
+  48% { transform: rotate(-12deg); }
+  60% { transform: rotate(8deg); }
+  72% { transform: rotate(-6deg); }
+  84% { transform: rotate(3deg); }
+}
+
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.45); }
+  70% { box-shadow: 0 0 0 12px rgba(220, 38, 38, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0); }
+}
+
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
