@@ -189,7 +189,7 @@ export function renderHomeView(container, { user, onNavigate, onDataChanged }) {
             <span class="badge badge-low">${watchedCount}/${totalEpisodes} Episode</span>
           </div>
           <p class="muted-text" style="margin:0 0 12px;">
-            Materi praktis Diet Diabetes (2 eps), Perawatan Kaki (3 eps), dan Penggunaan Insulin (2 eps).
+            Materi praktis Diet Diabetes (3 eps), Perawatan Kaki (3 eps), dan Penggunaan Insulin (2 eps).
           </p>
         </div>
         <button type="button" class="btn btn-secondary btn-sm btn-block" data-nav="education">Tonton Video Edukasi</button>

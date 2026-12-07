@@ -1,17 +1,17 @@
 ﻿// Structured curriculum for Diaora Video Education:
-// - Diet Diabetes: 2 episodes
+// - Diet Diabetes: 3 episodes
 // - Perawatan Kaki: 3 episodes
 // - Penggunaan Insulin: 2 episodes
 
 export const EDUCATION_CATEGORIES = [
-  { id: 'all', label: 'Semua (7)' },
-  { id: 'diet', label: 'Diet Diabetes (2)' },
+  { id: 'all', label: 'Semua (8)' },
+  { id: 'diet', label: 'Diet Diabetes (3)' },
   { id: 'kaki', label: 'Perawatan Kaki (3)' },
   { id: 'insulin', label: 'Penggunaan Insulin (2)' }
 ];
 
 export const EDUCATION_EPISODES = [
-  // DIET DIABETES — 2 EPISODE
+  // DIET DIABETES — 3 EPISODE
   {
     id: 'diet-1',
     category: 'diet',
@@ -79,6 +79,41 @@ export const EDUCATION_EPISODES = [
         heading: 'Pilihan Camilan Sehat',
         visualType: 'diet_snack',
         caption: 'Pilih buah utuh berserat (bukan jus manis), kacang-kacangan panggang secukupnya, dan air putih.'
+      }
+    ]
+  },
+  {
+    id: 'diet-3',
+    category: 'diet',
+    categoryLabel: 'Diet Diabetes',
+    episodeNumber: 3,
+    title: 'Edukasi Diabetes Melitus & Pengaturan Pola Makan',
+    videoSrc: './assets/videos/diet-episode-3.mp4',
+    durationSec: 423,
+    durationLabel: 'Video MP4',
+    accentColor: '#0f766e',
+    summary:
+      'Pemahaman menyeluruh tentang Diabetes Melitus, pengendalian kadar gula darah sehari-hari, serta penerapan pola makan sehat dan seimbang bagi penyandang diabetes.',
+    keyPoints: [
+      'Kenali Diabetes Melitus serta pentingnya menjaga kadar gula darah tetap terkontrol setiap hari.',
+      'Terapkan pengaturan makan terukur dengan memilih makanan bergizi seimbang dan membatasi asupan gula berlebih.',
+      'Kombinasikan pola makan sehat dengan pemantauan gula darah rutin serta kepatuhan terapi sesuai anjuran nakes.'
+    ],
+    scenes: [
+      {
+        heading: 'Mengenal Diabetes Melitus',
+        visualType: 'diet_3j',
+        caption: 'Diabetes Melitus dapat dikendalikan secara optimal melalui edukasi, pola makan tepat, dan gaya hidup sehat.'
+      },
+      {
+        heading: 'Pengaturan Pola Makan Harian',
+        visualType: 'diet_plate',
+        caption: 'Pilih komposisi makanan seimbang tinggi serat dan rendah gula sederhana untuk mencegah lonjakan glukosa.'
+      },
+      {
+        heading: 'Konsistensi Pemantauan Mandiri',
+        visualType: 'diet_ig',
+        caption: 'Pantau gula darah secara berkala dan patuhi jadwal makan serta pengobatan setiap hari.'
       }
     ]
   },

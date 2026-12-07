@@ -190,7 +190,7 @@ export function renderEducationView(container, { user }) {
         <div>
           <h1 class="page-title">Video Edukasi</h1>
           <p class="page-subtitle" style="margin-bottom:0;">
-            Diet Diabetes (2 eps) • Perawatan Kaki (3 eps) • Penggunaan Insulin (2 eps)
+            Diet Diabetes (3 eps) • Perawatan Kaki (3 eps) • Penggunaan Insulin (2 eps)
           </p>
         </div>
         <span class="badge badge-normal">${watchedSet.size}/${EDUCATION_EPISODES.length} Selesai</span>
