@@ -27,6 +27,9 @@
             <span class="bell-icon" aria-hidden="true">🔔</span>
             <span id="header-bell-badge" class="bell-badge hidden">0</span>
           </button>
+          <button id="header-account-btn" class="icon-btn hidden" type="button" title="Pengaturan &amp; Hapus Akun" aria-label="Pengaturan Akun">
+            ⚙️ Akun
+          </button>
           <button id="header-logout-btn" class="icon-btn" type="button" title="Keluar" aria-label="Keluar dari akun">
             Keluar
           </button>
@@ -82,6 +85,11 @@
         </button>
       </div>
     </div>
+  </div>
+
+  <!-- Patient Account Settings & Delete Account Modal (Instagram-style) -->
+  <div id="account-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="account-modal-title">
+    <div id="account-modal-card" class="modal-card account-modal-card"></div>
   </div>
 
   <!-- Toast Container -->

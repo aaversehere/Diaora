@@ -181,6 +181,34 @@ export async function loginUser({ role, identifier, password }) {
   return user;
 }
 
+export async function deleteAccount({ userId, password }) {
+  if (!password) {
+    throw new Error('Masukkan kata sandi Anda untuk mengonfirmasi penghapusan akun.');
+  }
+  const users = getUsers();
+  const target = users.find((u) => u.id === userId);
+  if (!target) {
+    throw new Error('Akun tidak ditemukan.');
+  }
+  if (target.role !== 'pasien') {
+    throw new Error('Penghapusan akun hanya tersedia untuk akun Pasien.');
+  }
+  const inputHash = await hashPassword(password);
+  if (target.passwordHash !== inputHash) {
+    throw new Error('Kata sandi salah. Penghapusan akun dibatalkan.');
+  }
+
+  const remaining = users.filter((u) => u.id !== userId);
+  writeJSON(USERS_KEY, remaining);
+  localStorage.removeItem(`${DATA_PREFIX}${userId}`);
+
+  const session = readJSON(SESSION_KEY, null);
+  if (session && session.userId === userId) {
+    localStorage.removeItem(SESSION_KEY);
+  }
+  return true;
+}
+
 function sortGlucoseLogsDesc(logs) {
   return [...(logs || [])].sort((a, b) =>
     `${b.date} ${b.time}`.localeCompare(`${a.date} ${a.time}`)
